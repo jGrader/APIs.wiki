@@ -15,3 +15,12 @@
 * UserId : int
 * ExtensionLimit : int
 * ExcuseLimit : int
+
+#### 3. UserModel
+* Id : int
+* Name : string
+* Surname : string
+* Email : string
+* Username : string
+* PasswordHash : string
+* GraduationYear : string
