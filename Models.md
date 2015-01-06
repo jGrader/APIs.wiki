@@ -10,3 +10,8 @@
 * OwnerId : int
 
 #### 2. CourseUserModel
+* Id : int
+* CourseId : int
+* UserId : int
+* ExtensionLimit : int
+* ExcuseLimit : int
