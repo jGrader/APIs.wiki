@@ -15,13 +15,13 @@ The following calls are currently available for the **Courses controller**:
 #### 3. POST: /api/Courses/Add 
 * Description: Add a new course.
 * Response Format: JSON of the added CourseModel
-* Parameters: {course} of type CourseModel (submit as JSON in the body of the message)
+* Parameters: {course} of type CourseModel (JSON in the body of the message)
 * Permissions: CanCreateCourse
 
 #### 4. PUT: /api/Courses/Update
 * Description: Update an existing course.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int and {course} of type CourseModel (submit as JSON in the body of the message)
+* Parameters: {courseId} of type int and {course} of type CourseModel (JSON in the body of the message)
 * Permissions: CanUpdateCourse
 
 #### 5. DELETE: /api/Courses/Delete/{courseId}
