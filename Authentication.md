@@ -1,4 +1,4 @@
-# Basic authentication
+# 1. Basic authentication
 
 When logging in the user, a request containing the header **Authorization** must be included. The content of this header must have the following format:
 > Basic base64StringOfUsernameAndPassword 
@@ -9,7 +9,7 @@ The Base64String must decode to the following format:
 Example: if the user has the username 'user' and the password 'password' then you must encode in Base64 the string **user:password**. The result of the encoding is **dXNlcjpwYXNzd29yZA==**. Therefore, the content of the **Authorization** header must be **Basic dXNlcjpwYXNzd29yZA==**. 
 
 
-## How does the API use this?
+### How does the API use this?
 
 The API will check for the existence of an **Authorization** header with that exact content for every single request made. It is recommended to make a request to the dummy action 'Authentication' of the controller 'Users' for security and client compliance reasons (see example for exact URL). _The action can only be called via the **'POST'** method._
 
@@ -39,3 +39,7 @@ $.ajax({
          }
     });
 ```
+
+# 2. SSH Key
+
+** WORK IN PROGRESS **
