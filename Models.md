@@ -8,3 +8,5 @@
 * StartDate : DateTime
 * EndDate : DateTime
 * OwnerId : int
+
+#### 2. CourseUserModel
