@@ -28,16 +28,16 @@ The following calls are currently available for the **Tasks controller**:
 * Description: Add a new task.
 * Response Format: JSON of the added [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel)
 * Parameters: {task} of type [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel) (JSON in the body of the message)
-* Permissions: None
+* Permissions: CanCreateTasks
 
-#### 4. PUT: /api/Tasks/Update
+#### 4. PUT: /api/Tasks/Update/{taskId}
 * Description: Update an existing task.
-* Response Format: HttpStatusCode
+* Response Format: JSON of the updated [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel)
 * Parameters: {taskId} of type int and {task} of type [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel) (JSON in the body of the message)
-* Permissions: None
+* Permissions: CanUpdateTasks
 
 #### 5. DELETE: /api/Tasks/Delete/{taskId}
 * Description: Delete an existing task.
 * Response Format: HttpStatusCode
 * Parameters: {taskId} of type int
-* Permissions: None
+* Permissions: CanDeleteTasks
