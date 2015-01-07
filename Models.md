@@ -30,3 +30,18 @@
 * Name : string
 * Percentage : int
 * CourseId : int
+
+#### 5. TaskModel
+* Id : int
+* Name : string
+* CourseId : int
+* GradeComponentId : int
+
+#### 6. EntityModel
+* Id : int
+* Name : string
+* Points : int
+* BonusPoints : int
+* OpenTime : DateTime
+* CloseTime : DateTime
+* TaskId : int
