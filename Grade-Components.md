@@ -22,7 +22,7 @@ The following calls are currently available for the **GradeComponents controller
 * Description: Retrieves all the Grade Components which belong to a certain course
 * Response Format: JSON of IEnumerable<[GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel)>
 * Parameters: {courseId} of type int
-* Permissions: None
+* Permissions: CanSeeGrades
 
 #### 5. POST: /api/GradeComponents/Add 
 * Description: Add a new Grade Component.
