@@ -6,10 +6,22 @@ The following calls are currently available for the **Tasks controller**:
 * Parameters: None
 * Permissions: None
 
-#### 2. GET: /api/Courses/Get/{courseId}
-* Description: Retrieves the details of a particular course.
+#### 2. GET: /api/Tasks/Get/{taskId}
+* Description: Retrieves the details of a particular task.
+* Response Format: JSON of [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel)
+* Parameters: {taskId} of type int
+* Permissions: None
+
+#### 3. GET: /api/Tasks/GetGradeComponent/{taskId}
+* Description: Retrieves the [Grade Component](https://github.com/jGrader/APIs/wiki/Grade-Components) to which this task belongs.
+* Response Format: JSON of [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel)
+* Parameters: {taskId} of type int
+* Permissions: None
+
+#### 4. GET: /api/Tasks/GetCourse/{taskId}
+* Description: Retrieves the [Course](https://github.com/jGrader/APIs/wiki/Courses) to which this task belongs.
 * Response Format: JSON of [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
-* Parameters: {courseId} of type int
+* Parameters: {taskId} of type int
 * Permissions: None
 
 #### 3. POST: /api/Courses/Add 
