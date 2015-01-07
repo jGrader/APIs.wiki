@@ -18,13 +18,19 @@ The following calls are currently available for the **Submissions controller**:
 * Parameters: {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
 * Permissions: None
 
-#### 4. PUT: /api/Submissions/Update
+#### 4. POST: /api/Submissions/UploadFile
+* Description: Upload a file on the server.
+* Response Format: string containing the file location
+* Parameters: {courseId} of type int, {entityId} of type int, {file} of type [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel) (JSON in the body of the message)
+* Permissions: None
+
+#### 5. PUT: /api/Submissions/Update
 * Description: Update an existing submission.
 * Response Format: HttpStatusCode
 * Parameters: {submissionId} of type int and {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
 * Permissions: None
 
-#### 5. DELETE: /api/Submissions/Delete/{submissionId}
+#### 6. DELETE: /api/Submissions/Delete/{submissionId}
 * Description: Delete an existing submission.
 * Response Format: HttpStatusCode
 * Parameters: {submissionId} of type int
