@@ -53,3 +53,8 @@
 * TimeStamp : DateTime
 * UserId : int
 * EntityId : int
+
+#### 8. FileModel
+* Filename : string
+* Contents : string
+* Username : string
