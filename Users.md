@@ -12,19 +12,7 @@ The following calls are currently available for the **Users controller**:
 * Parameters: None
 * Permission: None
 
-#### 3. POST: /api/Users/Add 
-* Description: Add a new user (not really needed because the user is added automatically when (s)he first logs in).
-* Response Format: JSON of the added [UserModel](https://github.com/jGrader/APIs/wiki/Models#3-usermodel)
-* Parameters: {user} of type [UserModel](https://github.com/jGrader/APIs/wiki/Models#3-usermodel) (JSON in the body of the message)
-* Permissions: None
-
-#### 4. PUT: /api/Users/Update
-* Description: Update an existing user.
-* Response Format: HttpStatusCode
-* Parameters: {userId} of type int and {user} of type [UserModel](https://github.com/jGrader/APIs/wiki/Models#3-usermodel) (JSON in the body of the message)
-* Permissions: None
-
-#### 5. DELETE: /api/Users/Delete/{userId}
+#### 3. DELETE: /api/Users/Delete/{userId}
 * Description: Delete an existing user.
 * Response Format: HttpStatusCode
 * Parameters: {userId} of type int
