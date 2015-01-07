@@ -24,9 +24,9 @@ The following calls are currently available for the **Submissions controller**:
 * Parameters: {courseId} of type int, {entityId} of type int, {file} of type [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel) (JSON in the body of the message)
 * Permissions: None
 
-#### 5. PUT: /api/Submissions/Update
+#### 5. PUT: /api/Submissions/Update/{submissionId}
 * Description: Update an existing submission.
-* Response Format: HttpStatusCode
+* Response Format: JSON of the updated [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
 * Parameters: {submissionId} of type int and {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
 * Permissions: None
 
