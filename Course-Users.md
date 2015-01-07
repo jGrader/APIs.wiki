@@ -16,16 +16,16 @@ The following calls are currently available for the **Courses Users controller**
 * Description: Add a new course.
 * Response Format: JSON of the added [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
 * Parameters: {courseUser} of type [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel) (JSON in the body of the message)
-* Permissions: None
+* Permissions: CanAddEnrollment
 
 #### 4. PUT: /api/CourseUsers/Update/{courseUserId}
 * Description: Update an existing course enrollment.
 * Response Format: JSON of the updated [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
 * Parameters: {courseUserId} of type int and {courseUser} of type [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
-* Permissions: None
+* Permissions: CanUpdateEnrollment
 
 #### 5. DELETE: /api/CourseUsers/Delete/{courseId}
 * Description: Delete an existing course enrollment.
 * Response Format: HttpStatusCode
 * Parameters: {courseUserId} of type int
-* Permissions: None
+* Permissions: CanDeleteEnrollment
