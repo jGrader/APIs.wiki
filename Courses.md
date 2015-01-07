@@ -20,7 +20,7 @@ The following calls are currently available for the **Courses controller**:
 
 #### 4. PUT: /api/Courses/Update
 * Description: Update an existing course.
-* Response Format: HttpStatusCode
+* Response Format: JSON of the updated [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
 * Parameters: {courseId} of type int and {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
 * Permissions: CanUpdateCourse
 
