@@ -2,30 +2,36 @@ The following calls are currently available for the **Entities controller**:
 
 #### 1. GET: /api/Entities/All
 * Description: Retrieves a list of all available entities (rather useless).
-* Response Format: JSON of IEnumerable<[EntityModel](https://github.com/jGrader/APIs/wiki/Models#5-entitymodel)>
+* Response Format: JSON of IEnumerable<[EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)>
 * Parameters: None
 * Permissions: None
 
 #### 2. GET: /api/Entities/Get/{entityId}
 * Description: Retrieves the details of a particular entity.
-* Response Format: JSON of [EntityModel](https://github.com/jGrader/APIs/wiki/Models#5-entitymodel)
+* Response Format: JSON of [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
 * Parameters: {entityId} of type int
 * Permissions: None
 
-#### 3. POST: /api/Courses/Add 
-* Description: Add a new course.
-* Response Format: JSON of the added [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
-* Parameters: {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanCreateCourse
+#### 3. GET: /api/Entities/GetTask/{entityId} 
+* Description: Retrieves the details of the Task to which a particular entity belongs to.
+* Response Format: JSON of [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel)
+* Parameters: {entityId} of type int
+* Permissions: None
+
+#### 4. POST: /api/Entities/Add 
+* Description: Add a new entity.
+* Response Format: JSON of the added [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
+* Parameters: {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
+* Permissions: None
 
 #### 4. PUT: /api/Courses/Update
-* Description: Update an existing course.
+* Description: Update an existing entity.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int and {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanUpdateCourse
+* Parameters: {entityId} of type int and {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
+* Permissions: None
 
-#### 5. DELETE: /api/Courses/Delete/{courseId}
-* Description: Delete an existing course.
+#### 5. DELETE: /api/Courses/Delete/{entityId}
+* Description: Delete an existing entity.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int
-* Permissions: CanDeleteCourse
+* Parameters: {entityId} of type int
+* Permissions: None
