@@ -4,3 +4,5 @@ Use this as the **official documentation** for the Grader API. We will try to ke
 
 
 **NOTE:** The documentation describes the current state of the API, not the intended final one. If there is no Permission written down that doesn't mean there won't be one ... it's just work in progress for now :)
+
+**NEED A NEW EXPOSED API URL ???** Please submit a feature request. 
