@@ -24,20 +24,20 @@ The following calls are currently available for the **Tasks controller**:
 * Parameters: {taskId} of type int
 * Permissions: None
 
-#### 3. POST: /api/Courses/Add 
-* Description: Add a new course.
-* Response Format: JSON of the added [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
-* Parameters: {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanCreateCourse
+#### 5. POST: /api/Tasks/Add 
+* Description: Add a new task.
+* Response Format: JSON of the added [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel)
+* Parameters: {task} of type [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel) (JSON in the body of the message)
+* Permissions: None
 
-#### 4. PUT: /api/Courses/Update
-* Description: Update an existing course.
+#### 4. PUT: /api/Tasks/Update
+* Description: Update an existing task.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int and {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanUpdateCourse
+* Parameters: {taskId} of type int and {task} of type [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel) (JSON in the body of the message)
+* Permissions: None
 
-#### 5. DELETE: /api/Courses/Delete/{courseId}
-* Description: Delete an existing course.
+#### 5. DELETE: /api/Tasks/Delete/{taskId}
+* Description: Delete an existing task.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int
-* Permissions: CanDeleteCourse
+* Parameters: {taskId} of type int
+* Permissions: None
