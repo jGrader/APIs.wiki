@@ -22,16 +22,16 @@ The following calls are currently available for the **Entities controller**:
 * Description: Add a new entity.
 * Response Format: JSON of the added [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
 * Parameters: {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
-* Permissions: None
+* Permissions: CanCreateEntities
 
-#### 4. PUT: /api/Entities/Update
+#### 4. PUT: /api/Entities/Update/{entityId}
 * Description: Update an existing entity.
-* Response Format: HttpStatusCode
+* Response Format: JSON of the updated [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
 * Parameters: {entityId} of type int and {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
-* Permissions: None
+* Permissions: CanUpdateEntities
 
 #### 5. DELETE: /api/Entities/Delete/{entityId}
 * Description: Delete an existing entity.
 * Response Format: HttpStatusCode
 * Parameters: {entityId} of type int
-* Permissions: None
+* Permissions: CanDeleteEntities
