@@ -30,9 +30,9 @@ The following calls are currently available for the **GradeComponents controller
 * Parameters: {gradeComponent} of type [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel) (JSON in the body of the message)
 * Permissions: CanCreateGradedPart
 
-#### 6. PUT: /api/GradeComponents/Update
+#### 6. PUT: /api/GradeComponents/Update/{gradeComponentId}
 * Description: Update an existing Grade Component.
-* Response Format: HttpStatusCode
+* Response Format: JSON of the updated [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel)
 * Parameters: {gradeComponentId} of type int and {gradeComponent} of type [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel) (JSON in the body of the message)
 * Permissions: CanUpdateGradedPart
 
