@@ -24,20 +24,20 @@ The following calls are currently available for the **GradeComponents controller
 * Parameters: {courseId} of type int
 * Permissions: None
 
-#### 3. POST: /api/GradeComponents/Add 
-* Description: Add a new course.
-* Response Format: JSON of the added [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
-* Parameters: {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanCreateCourse
+#### 5. POST: /api/GradeComponents/Add 
+* Description: Add a new Grade Component.
+* Response Format: JSON of the added [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel)
+* Parameters: {gradeComponent} of type [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel) (JSON in the body of the message)
+* Permissions: CanCreateGradedPart
 
-#### 4. PUT: /api/GradeComponents/Update
-* Description: Update an existing course.
+#### 6. PUT: /api/GradeComponents/Update
+* Description: Update an existing Grade Component.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int and {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanUpdateCourse
+* Parameters: {gradeComponentId} of type int and {gradeComponent} of type [GradeComponentModel](https://github.com/jGrader/APIs/wiki/Models#4-gradecomponentmodel) (JSON in the body of the message)
+* Permissions: CanUpdateGradedPart
 
-#### 5. DELETE: /api/GradeComponents/Delete/{courseId}
-* Description: Delete an existing course.
+#### 7. DELETE: /api/GradeComponents/Delete/{gradeComponentId}
+* Description: Delete an existing Grade Component.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int
-* Permissions: CanDeleteCourse
+* Parameters: {gradeComponentId} of type int
+* Permissions: CanDeleteGradedPart
