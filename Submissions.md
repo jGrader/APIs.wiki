@@ -18,7 +18,7 @@ The following calls are currently available for the **Submissions controller**:
 * Parameters: {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
 * Permissions: None
 
-#### 4. POST: /api/Submissions/UploadFile
+#### 4. POST: /api/Submissions/UploadFile/{courseId}/{entityId}
 * Description: Upload a file on the server.
 * Response Format: string containing the file location
 * Parameters: {courseId} of type int, {entityId} of type int, {file} of type [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel) (JSON in the body of the message)
