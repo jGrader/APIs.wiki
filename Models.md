@@ -45,3 +45,11 @@
 * OpenTime : DateTime
 * CloseTime : DateTime
 * TaskId : int
+
+#### 7. SubmissionModel
+* Id : int
+* FileName : string
+* FilePath : string
+* TimeStamp : DateTime
+* UserId : int
+* EntityId : int
