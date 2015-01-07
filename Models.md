@@ -24,3 +24,9 @@
 * Username : string
 * PasswordHash : string
 * GraduationYear : string
+
+#### 4. GradeComponentModel
+* Id : int
+* Name : string
+* Percentage : int
+* CourseId : int
