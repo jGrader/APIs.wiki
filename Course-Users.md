@@ -18,9 +18,9 @@ The following calls are currently available for the **Courses Users controller**
 * Parameters: {courseUser} of type [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel) (JSON in the body of the message)
 * Permissions: None
 
-#### 4. PUT: /api/CourseUsers/Update
+#### 4. PUT: /api/CourseUsers/Update/{courseUserId}
 * Description: Update an existing course enrollment.
-* Response Format: HttpStatusCode
+* Response Format: JSON of the updated [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
 * Parameters: {courseUserId} of type int and {courseUser} of type [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
 * Permissions: None
 
