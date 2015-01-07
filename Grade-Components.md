@@ -16,7 +16,7 @@ The following calls are currently available for the **GradeComponents controller
 * Description: Retrieves the details of the course to which a particular Grade Component belongs.
 * Response Format: JSON of [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
 * Parameters: {gradeComponentId} of type int
-* Permissions: None
+* Permissions: CanSeeGrades
 
 #### 4. GET: /api/GradeComponents/GetForCourse/{courseId}
 * Description: Retrieves all the Grade Components which belong to a certain course
