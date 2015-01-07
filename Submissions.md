@@ -6,26 +6,26 @@ The following calls are currently available for the **Submissions controller**:
 * Parameters: None
 * Permissions: None
 
-#### 2. GET: /api/Courses/Get/{courseId}
-* Description: Retrieves the details of a particular course.
-* Response Format: JSON of [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
-* Parameters: {courseId} of type int
+#### 2. GET: /api/Submissions/Get/{submissionId}
+* Description: Retrieves the details of a particular submission.
+* Response Format: JSON of [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
+* Parameters: {submissionId} of type int
 * Permissions: None
 
-#### 3. POST: /api/Courses/Add 
-* Description: Add a new course.
-* Response Format: JSON of the added [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)
-* Parameters: {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanCreateCourse
+#### 3. POST: /api/Submissions/Add 
+* Description: Add a new submission.
+* Response Format: JSON of the added [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
+* Parameters: {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
+* Permissions: None
 
-#### 4. PUT: /api/Courses/Update
-* Description: Update an existing course.
+#### 4. PUT: /api/Submissions/Update
+* Description: Update an existing submission.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int and {course} of type [CourseModel](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel) (JSON in the body of the message)
-* Permissions: CanUpdateCourse
+* Parameters: {submissionId} of type int and {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
+* Permissions: None
 
-#### 5. DELETE: /api/Courses/Delete/{courseId}
-* Description: Delete an existing course.
+#### 5. DELETE: /api/Submissions/Delete/{submissionId}
+* Description: Delete an existing submission.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int
-* Permissions: CanDeleteCourse
+* Parameters: {submissionId} of type int
+* Permissions: None
