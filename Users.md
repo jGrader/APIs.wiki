@@ -16,4 +16,4 @@ The following calls are currently available for the **Users controller**:
 * Description: Delete an existing user.
 * Response Format: HttpStatusCode
 * Parameters: {userId} of type int
-* Permissions: None
+* Permissions: CanDeleteUser (reserved for SuperUsers)
