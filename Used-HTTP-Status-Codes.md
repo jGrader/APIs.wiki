@@ -5,3 +5,4 @@ This is a list of all HTTP Status Codes used by the Web API:
 * Forbidden - 402
 * Not Found - 404
 * Internal Server Error - 500
+* Not Implemented - 501
