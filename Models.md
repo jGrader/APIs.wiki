@@ -79,4 +79,4 @@
 #### 11. TeamModel
 * Id : int
 * EntityId : int
-* TeamMembers : UserModel
+* TeamMembers : [UserModel](https://github.com/jGrader/APIs/wiki/Models#3-usermodel)
