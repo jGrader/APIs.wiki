@@ -1,6 +1,30 @@
 The following **JavaScript / jQuery** code is available:
 
 ```
+function getFileDetails() {
+            var courseId = $('#courseId').val();
+            var fileId = $('#fileId').val();
+            if (!courseId || !fileId) {
+                return;
+            }
+
+            var headers = new Array();
+            headers["SessionId"] = sessionId;
+            headers["contentType"] = 'application/json; charset=utf-8';
+
+            $.ajax(
+            {
+                url: "api/Courses/" + courseId + "/Files/Get/" + fileId,
+                headers: headers,
+                type: 'GET',
+                success: function (data) {
+                    $('#FileName').val(data.FileName);
+                    $('#Extension').val(data.Extension);
+                    $('#EntityId').val(data.Id);
+                }
+            });
+        }
+
  $('#Upload').click(function(e) {
                 e.preventDefault();
 
