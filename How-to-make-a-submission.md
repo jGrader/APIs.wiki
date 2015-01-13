@@ -54,7 +54,6 @@ function getFileDetails() {
                     headers: headers,
                     type: 'POST',
                     data: formData,
-                    //data: JSON.stringify(files),
                     cache: false,
                     contentType: false,
                     processData: false,
