@@ -75,3 +75,7 @@
 * Extension : string
 * OriginalFileName : string
 * EntityId : string
+
+#### 11. TeamModel
+* Id : int
+* EntityId : int
