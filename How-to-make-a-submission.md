@@ -45,10 +45,10 @@ Together with this HTML:
         <input type="file" name="data" id="fileInput" multiple="multiple" />
          
         <form id="fileSubmission">            
-            <input type="text" width="10" onchange="getFileDetails()" autocomplete="off" placeholder="FileId" name="files[0].Id" id="fileId" /> 
-            <input type="hidden" name="files[0].FileName" id="FileName"/>
-            <input type="hidden" name="files[0].Extension" id="Extension"/>
-            <input type="hidden" name="files[0].EntityId" id="EntityId"/>
+            <input type="text" width="10" onchange="getFileDetails()" autocomplete="off" placeholder="FileId"  id="fileId" /> 
+            <input type="hidden" id="FileName"/>
+            <input type="hidden" id="Extension"/>
+            <input type="hidden" id="EntityId"/>
             <br /><br />
             <input type="submit" id="Upload" value="Upload" />
         </form>
