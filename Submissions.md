@@ -3,38 +3,29 @@ The following URL structure exists for this controller:
 
 The following calls are currently available for the **Submissions controller**:
 
-#### 1. GET: /api/Courses/{courseId}/Submissions/All
-* Description: Retrieves a list of all available submissions (rather useless).
+#### 1. GET: /api/Submissions/All
+* Description: Retrieves a list of all available submissions.
 * Response Format: JSON of IEnumerable<[SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)>
 * Parameters: None
-* Permissions: None
+* Permissions: CanSeeAllSubmissions
 
-#### 2. GET: /api/Courses/{courseId}/Submissions/Get/{submissionId}
-* Description: Retrieves the details of a particular submission.
+#### 2. GET: /api/Courses/{courseId : int}/Submissions/All
+* Description: Retrieves a list of all available submissions for a certain course.
+* Response Format: JSON of IEnumerable<[SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)>
+* Permissions: CanSeeSubmissions
+
+#### 3. GET: /api/Courses/{courseId : int}/Submissions/Get/{submissionId : int}
+* Description: Retrieves the details of a particular submission belonging to a certain course.
 * Response Format: JSON of [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
-* Parameters: {submissionId} of type int
-* Permissions: None
+* Permissions: CanSeeSubmissions
 
-#### 3. POST: /api/Courses/{courseId}/Submissions/Add 
+#### 4. POST: /api/Courses/{courseId : int}/Submissions/Add 
 * Description: Add a new submission.
 * Response Format: JSON of the added [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
-* Parameters: {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
-* Permissions: None
+* Parameters: The request needs to contain the header 'multipart/form-data' and submit the file together with the [FileModelExtension](https://github.com/jGrader/APIs/wiki/Models#11-filemodelextension). For more information on how to add submissions / upload files, please see this page.
+* Permissions: CanCreateSubmissions
 
-#### 4. POST: /api/Courses/{courseId}/Submissions/UploadFile/{courseId}/{entityId}
-* Description: Upload a file on the server.
-* Response Format: string containing the file location
-* Parameters: {courseId} of type int, {entityId} of type int, {file} of type [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel) (JSON in the body of the message)
-* Permissions: None
-
-#### 5. PUT: /api/Courses/{courseId}/Submissions/Update/{submissionId}
-* Description: Update an existing submission.
-* Response Format: JSON of the updated [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
-* Parameters: {submissionId} of type int and {submission} of type [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel) (JSON in the body of the message)
-* Permissions: None
-
-#### 6. DELETE: /api/Courses/{courseId}/Submissions/Delete/{submissionId}
+#### 5. DELETE: /api/Courses/{courseId : int}/Submissions/Delete/{submissionId : int}
 * Description: Delete an existing submission.
 * Response Format: HttpStatusCode
-* Parameters: {submissionId} of type int
-* Permissions: None
+* Permissions: CanDeleteSubmissions
