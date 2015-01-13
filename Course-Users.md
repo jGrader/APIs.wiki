@@ -31,11 +31,11 @@ The following calls are currently available for the **Courses Users controller**
 #### 5. PUT: /api/Courses/{courseId}/CourseUsers/Update/{courseUserId}
 * Description: Update an existing course enrollment.
 * Response Format: JSON of the updated [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
-* Parameters: {courseId} of type int and {courseUserId} of type int and {courseUser} of type [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
+* Parameters: {courseId} of type int and {courseId} of type int and {courseUserId} of type int and {courseUser} of type [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
 * Permissions: CanUpdateEnrollment
 
-#### 6. DELETE: /api/Courses/{courseId}/CourseUsers/Delete/{courseId}
+#### 6. DELETE: /api/Courses/{courseId}/CourseUsers/Delete/{courseUserId}
 * Description: Delete an existing course enrollment.
 * Response Format: HttpStatusCode
-* Parameters: {courseUserId} of type int
+* Parameters: {courseId} of type int and {courseUserId} of type int
 * Permissions: CanDeleteEnrollment
