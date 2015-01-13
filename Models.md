@@ -48,13 +48,23 @@
 
 #### 7. SubmissionModel
 * Id : int
-* FileName : string
+* FileId : string
+* UserId : int
 * FilePath : string
 * TimeStamp : DateTime
-* UserId : int
-* EntityId : int
 
 #### 8. FileModel
-* Filename : string
-* Contents : string
-* Username : string
+* Id : int
+* FileName : string
+* Extension : string
+* EntityId : string
+
+#### 9. GradeModel
+* Id : int
+* UserId : int
+* GraderId : int
+* EntityId : int
+* Grade : int
+* BonusGrade : int
+* Comment : string
+* TimeStamp : DateTime
