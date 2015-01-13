@@ -1,3 +1,6 @@
+The following URL structure exists for this controller:
+> api/Users/{action}/{userId : optional}
+
 The following calls are currently available for the **Users controller**:
 
 #### 1. POST: /api/Users/Authentication
