@@ -79,3 +79,4 @@
 #### 11. TeamModel
 * Id : int
 * EntityId : int
+* TeamMembers : UserModel
