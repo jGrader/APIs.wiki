@@ -12,11 +12,9 @@ The following **JavaScript / jQuery** code is available:
 
                 var headers = new Array();
                 headers["SessionId"] = sessionId;
-                headers["contentType"] = "application/json; charset=UTF-8";
 
                 var formData = new FormData();
                 var opmlFile = $('#fileInput').get(0).files;
-
 
                 var files = [];
                 files.push({ 'Id': $('#fileId').val(), 'OriginalFileName': opmlFile[0].name, 'FileName': $('#FileName').val(), 'Extension': $('#Extension').val(), 'EntityId': $('#EntityId').val() });
