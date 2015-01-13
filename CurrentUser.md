@@ -17,6 +17,6 @@ The following calls are currently available for the **CurrentUser controller**:
 
 #### 3. GET: /api/CurrentUser/Grades/{courseId}
 * Description: Retrieves a list of all the grades the current user has for the given course
-* Response Format: JSON of [GradeModel](https://github.com/jGrader/APIs/wiki/Models#2=8-grademodel)
+* Response Format: JSON of [GradeModel](https://github.com/jGrader/APIs/wiki/Models#2=9-grademodel)
 * Parameters: {courseId} of type int
 * Permissions: None
