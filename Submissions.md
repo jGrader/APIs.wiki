@@ -1,3 +1,6 @@
+The following URL structure exists for this controller:
+> api/Courses/{courseId}/Submissions/{action}/{submissionId : optional}
+
 The following calls are currently available for the **Submissions controller**:
 
 #### 1. GET: /api/Courses/{courseId}/Submissions/All
