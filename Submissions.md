@@ -22,7 +22,7 @@ The following calls are currently available for the **Submissions controller**:
 #### 4. POST: /api/Courses/{courseId : int}/Submissions/Add 
 * Description: Add a new submission.
 * Response Format: JSON of the added [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#7-submissionmodel)
-* Parameters: The request needs to contain the header 'multipart/form-data' and submit the file together with the [FileModelExtension](https://github.com/jGrader/APIs/wiki/Models#11-filemodelextension). For more information on how to add submissions / upload files, please see this page.
+* Parameters: The request needs to contain the header 'multipart/form-data' and submit the file together with the [FileModelExtension](https://github.com/jGrader/APIs/wiki/Models#10-filemodelextension). For more information on how to add submissions / upload files, please see [this page](https://github.com/jGrader/APIs/wiki/How-to-make-a-submission).
 * Permissions: CanCreateSubmissions
 
 #### 5. DELETE: /api/Courses/{courseId : int}/Submissions/Delete/{submissionId : int}
