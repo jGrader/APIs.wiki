@@ -33,13 +33,13 @@ The following calls are currently available for the **Entities controller**:
 * Parameters: {courseId} of type int and {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
 * Permissions: CanCreateEntities
 
-#### 4. PUT: /api/Courses/{courseId}/Entities/Update/{entityId}
+#### 6. PUT: /api/Courses/{courseId}/Entities/Update/{entityId}
 * Description: Update an existing entity.
 * Response Format: JSON of the updated [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
 * Parameters: {courseId} of type int and {entityId} of type int and {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
 * Permissions: CanUpdateEntities
 
-#### 5. DELETE: /api/Courses/{courseId}/Entities/Delete/{entityId}
+#### 7. DELETE: /api/Courses/{courseId}/Entities/Delete/{entityId}
 * Description: Delete an existing entity.
 * Response Format: HttpStatusCode
 * Parameters: {courseId} of type int and {entityId} of type int
