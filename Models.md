@@ -68,3 +68,10 @@
 * BonusGrade : int
 * Comment : string
 * TimeStamp : DateTime
+
+#### 10. FileModelExtension
+* Id : int
+* FileName : string
+* Extension : string
+* OriginalFileName : string
+* EntityId : string
