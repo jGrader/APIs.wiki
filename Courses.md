@@ -1,3 +1,6 @@
+The following URL structure exists for this controller:
+> api/Courses/{action}/{courseId : optional}
+
 The following calls are currently available for the **Courses controller**:
 
 #### 1. GET: /api/Courses/All
