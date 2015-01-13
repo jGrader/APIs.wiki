@@ -18,26 +18,19 @@ The following calls are currently available for the **Entities controller**:
 * Response Format: JSON of [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel)
 * Permissions: CanSeeFiles
 
-#### 4. GET: /api/Courses/{courseId}/Entities/GetTask/{entityId} 
-* Description: Retrieves the details of the Task to which a particular entity belongs to.
-* Response Format: JSON of [TaskModel](https://github.com/jGrader/APIs/wiki/Models#5-taskmodel)
-* Parameters: {courseId} of type int and {entityId} of type int
-* Permissions: CanSeeTasks
+#### 4. POST: /api/Courses/{courseId : int}/Files/Add 
+* Description: Add a new file.
+* Response Format: JSON of the added [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel)
+* Parameters: {file} of type [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel) (JSON in the body of the message)
+* Permissions: CanCreateFiles
 
-#### 5. POST: /api/Courses/{courseId}/Entities/Add 
-* Description: Add a new entity.
-* Response Format: JSON of the added [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
-* Parameters: {courseId} of type int and {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
-* Permissions: CanCreateEntities
+#### 5. PUT: /api/Courses/{courseId : int}/Files/Update/{fileId : int}
+* Description: Update an existing file.
+* Response Format: JSON of the updated [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel)
+* Parameters: {file} of type [FileModel](https://github.com/jGrader/APIs/wiki/Models#8-filemodel) (JSON in the body of the message)
+* Permissions: CanUpdateFiles
 
-#### 6. PUT: /api/Courses/{courseId}/Entities/Update/{entityId}
-* Description: Update an existing entity.
-* Response Format: JSON of the updated [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel)
-* Parameters: {courseId} of type int and {entityId} of type int and {entity} of type [EntityModel](https://github.com/jGrader/APIs/wiki/Models#6-entitymodel) (JSON in the body of the message)
-* Permissions: CanUpdateEntities
-
-#### 7. DELETE: /api/Courses/{courseId}/Entities/Delete/{entityId}
-* Description: Delete an existing entity.
+#### 6. DELETE: /api/Courses/{courseId : int}/Files/Delete/{fileId : int}
+* Description: Delete an existing file.
 * Response Format: HttpStatusCode
-* Parameters: {courseId} of type int and {entityId} of type int
-* Permissions: CanDeleteEntities
+* Permissions: CanDeleteFiles
