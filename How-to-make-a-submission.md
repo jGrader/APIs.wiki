@@ -36,3 +36,21 @@ The following **JavaScript / jQuery** code is available:
                 });
             });
 ```
+
+Together with this HTML:
+```
+<div>
+        <h3>If file submission, write courseId and file Id</h3>
+        <input type="text" width="10" onchange="getFileDetails()" autocomplete="off" placeholder="CourseId" id="courseId" />    
+        <input type="file" name="data" id="fileInput" multiple="multiple" />
+         
+        <form id="fileSubmission">            
+            <input type="text" width="10" onchange="getFileDetails()" autocomplete="off" placeholder="FileId" name="files[0].Id" id="fileId" /> 
+            <input type="hidden" name="files[0].FileName" id="FileName"/>
+            <input type="hidden" name="files[0].Extension" id="Extension"/>
+            <input type="hidden" name="files[0].EntityId" id="EntityId"/>
+            <br /><br />
+            <input type="submit" id="Upload" value="Upload" />
+        </form>
+    </div>
+```
