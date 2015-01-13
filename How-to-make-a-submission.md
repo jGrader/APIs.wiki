@@ -1,3 +1,5 @@
+**NOTE:** For testing purposes, this code only uploads ONE file. The logic holds for any number of files though.
+
 The following **JavaScript / jQuery** code is available:
 
 ```
