@@ -80,3 +80,14 @@
 * Id : int
 * EntityId : int
 * TeamMembers : IEnumerable<[UserModel](https://github.com/jGrader/APIs/wiki/Models#3-usermodel)>
+
+#### 12. ExcuseModel
+* Id : int
+* EntityId : int
+* UserId : int
+
+#### 13. ExtensionModel
+* Id : int
+* EntityId : int
+* UserId : int
+* NewDeadline : DateTime
