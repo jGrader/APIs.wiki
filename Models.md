@@ -1,5 +1,6 @@
 #### 1. CourseModel
 * Id : int
+* OwnerId : int
 * Name : string
 * CourseNumber : int
 * ShortName : string
@@ -7,14 +8,15 @@
 * Year : int
 * StartDate : DateTime
 * EndDate : DateTime
-* OwnerId : int
+* ExtensionLimit : int
+* ExcuseLimit : int
 
 #### 2. CourseUserModel
 * Id : int
 * CourseId : int
 * UserId : int
-* ExtensionLimit : int
-* ExcuseLimit : int
+* ExtensionNumber : int
+* ExcuseNumber : int
 
 #### 3. UserModel
 * Id : int
