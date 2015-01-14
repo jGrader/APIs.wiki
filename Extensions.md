@@ -14,7 +14,7 @@ The following calls are currently available for the **Extensions controller**:
 * Permissions: None
 
 #### 3. POST: /api/Courses/{courseId : int}/Extensions/Add 
-* Description: Add a new extension.
+* Description: Add a new request for an extension.
 * Response Format: JSON of the added [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)
 * Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel) (JSON in the body of the message)
 * Permissions: None
