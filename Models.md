@@ -87,9 +87,11 @@
 * Id : int
 * EntityId : int
 * UserId : int
+* IsGranted : bool
 
 #### 13. ExtensionModel
 * Id : int
 * EntityId : int
 * UserId : int
 * NewDeadline : DateTime
+* IsGranted : bool
