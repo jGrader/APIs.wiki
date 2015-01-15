@@ -11,7 +11,7 @@ The following calls are currently available for the **Extensions controller**:
 #### 2. GET: /api/Courses/{courseId : int}/Extensions/All
 * Description: Retrieves a list of all available Extensions for this course.
 * Response Format: JSON of IEnumerable<[ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)>
-* Permissions: None
+* Permissions: CanGrantExtensions
 
 #### 3. POST: /api/Courses/{courseId : int}/Extensions/Add 
 * Description: Add a new request for an extension.
