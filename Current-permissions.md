@@ -3,7 +3,7 @@
 The following permissions are being currently used:
 
 ```
-       public enum SuperUserPermissions
+      public enum SuperUserPermissions
     {
         CanDeleteUser = 1,
         CanSeeAllUsers = 1 << 2,
@@ -17,6 +17,7 @@ The following permissions are being currently used:
         CanSeeAllTeams = 1 << 10,
         CanSeeAllGrades = 1 << 11,
         CanSeeAllExtensions = 1 << 12,
+        CanSeeAllExcuses = 1 << 13
     }
 
     public enum AdminPermissions
@@ -64,5 +65,6 @@ The following permissions are being currently used:
         CanGrade = 1 << 21,
         CanSeeExtensions = 1 << 22,
         CanGrantExtensions = 1 << 23,
+        CanGrantExcuses = 1 << 24
     }
 ```
