@@ -8,7 +8,7 @@ The following calls are currently available for the **Users controller**:
 * Response Format: JSON of IEnumerable<[UserModel](https://github.com/jGrader/APIs/wiki/Models#3-usermodel)>
 * Permission: CanSeeAllUsers
 
-#### 2. POST: /api/Users/Authentication
+#### 2. POST: /api/Users/Login
 * Description: Dummy route to trigger the [Authentication handler](https://github.com/jGrader/APIs/wiki/Authentication).
 * Response Format: NoContent StatusCode
 * Permission: None
@@ -17,3 +17,8 @@ The following calls are currently available for the **Users controller**:
 * Description: Delete an existing user.
 * Response Format: HttpStatusCode
 * Permissions: CanDeleteUser
+
+#### 4. POST: /api/Users/Logout
+* Description: Log the current user out of the system.
+* Response Format: OK if successful, InternalServerError if not.
+* Permissions: None
