@@ -28,9 +28,9 @@ The following calls are currently available for the **Grades controller**:
 * Description: Update an existing Grade.
 * Response Format: JSON of the updated [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel)
 * Parameters: {grade} of type [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel) (JSON in the body of the message)
-* Permissions: CanGrade
+* Permissions: CanUpdateGrade
 
 #### 6. DELETE: /api/Courses/{courseId : int}/Grades/Delete/{gradeId : int}
 * Description: Delete an existing Grade.
 * Response Format: HttpStatusCode
-* Permissions: CanGrade
+* Permissions: CanDeleteGrade
