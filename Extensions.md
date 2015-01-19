@@ -13,19 +13,19 @@ The following calls are currently available for the **Extensions controller**:
 * Response Format: JSON of IEnumerable<[ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)>
 * Permissions: CanGrantExtensions
 
-#### 3. POST: /api/Courses/{courseId : int}/Extensions/Add?userId={int value}
-* Description: Add a extension for a certain user to a certain course.
-* Response Format: JSON of the added [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)
-* Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel) (JSON in the body of the message), {userId} of type int
+#### 3. POST: /api/Courses/{courseId : int}/Extensions/Add?userId={int value}&wholeTeam={true/false}
+* Description: Add a extension for a certain user / team to a certain course.
+* Response Format: HttpStatusCode
+* Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel) (JSON in the body of the message), {userId} of type int, {wholeTeam} of type bool
 * Permissions: None
 
 #### 4. PUT: /api/Courses/{courseId : int}/Extensions/Update/{extensionId : int}
-* Description: Update an existing extension.
-* Response Format: JSON of the updated [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)
+* Description: Update an existing extension for a user / team.
+* Response Format: HttpStatusCode
 * Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel) (JSON in the body of the message)
 * Permissions: CanGrantExtensions
 
 #### 5. DELETE: /api/Courses/{courseId : int}/Extensions/Delete/{extensionId : int}
-* Description: Delete an existing extension.
+* Description: Delete an existing extension for a user / team.
 * Response Format: HttpStatusCode
 * Permissions: CanGrantExtensions
