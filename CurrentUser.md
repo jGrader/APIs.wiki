@@ -22,10 +22,19 @@ The following calls are currently available for the **CurrentUser controller**:
 * Parameters: {isPredicted} of type bool
 
 #### 5. GET: /api/CurrentUser/ExtensionRequests/{courseId : int}
-* Description: Returns a list of all the extension request the current user has made for a particular course.
+* Description: Returns a list of all the extension requests the current user has made for a particular course.
 * Response Format: JSON of IEnumerable<[ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#2=13-extensionmodel)>
 
 #### 6. POST: /api/CurrentUser/ExtensionRequest/{courseId : int}
 * Description: Registers a new extension request for the current user to a certain course.
 * Response Format: JSON of [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#2=13-extensionmodel)
 * Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#2=13-extensionmodel)
+
+#### 7. GET: /api/CurrentUser/ExcuseRequests/{courseId : int}
+* Description: Returns a list of all the excuse requests the current user has made for a particular course.
+* Response Format: JSON of IEnumerable<[ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#2=12-excusemodel)>
+
+#### 8. POST: /api/CurrentUser/ExcuseRequest/{courseId : int}
+* Description: Registers a new excuse request for the current user to a certain course.
+* Response Format: JSON of [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#2=12-excusemodel)
+* Parameters: {extension} of type [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#2=12-excusemodel)
