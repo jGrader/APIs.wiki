@@ -20,9 +20,10 @@ The following calls are currently available for the **Courses Users controller**
 * Permissions: None
 
 #### 4. GET: /api/Courses/{courseId : int}/CourseUsers/GetEnrollmentGrade/{courseUserId : int}
-* Description:
-* Response Format:
-* Permissions : 
+* Description: Get the predicted or current grade of the enrolled user.
+* Response Format: int
+* Parameters: {isPredicted} of type bool
+* Permissions : CanSeeFinalGrades
 
 #### 5. POST: /api/Courses/{courseId : int}/CourseUsers/Add 
 * Description: Add a new course.
