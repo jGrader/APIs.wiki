@@ -37,4 +37,4 @@ The following calls are currently available for the **CurrentUser controller**:
 #### 8. POST: /api/CurrentUser/ExcuseRequest/{courseId : int}
 * Description: Registers a new excuse request for the current user to a certain course.
 * Response Format: JSON of [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#2=12-excusemodel)
-* Parameters: {extension} of type [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#2=12-excusemodel)
+* Parameters: {excuse} of type [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#2=12-excusemodel)
