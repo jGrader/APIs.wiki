@@ -19,7 +19,7 @@ The following calls are currently available for the **Courses Users controller**
 * Response Format: JSON of [CourseUser](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel)
 * Permissions: None
 
-#### 4. GET: /api/Courses/{courseId : int}/CourseUsers/GetEnrollmentGrade/{courseUserId : int}
+#### 4. GET: /api/Courses/{courseId : int}/CourseUsers/GetEnrollmentGrade/{courseUserId : int}?isPredicted={true/false}
 * Description: Get the predicted or current grade of the enrolled user.
 * Response Format: int
 * Parameters: {isPredicted} of type bool
