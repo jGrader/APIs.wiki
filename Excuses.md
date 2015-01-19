@@ -14,18 +14,18 @@ The following calls are currently available for the **Excuses controller**:
 * Permissions: CanGrantExcuses
 
 #### 3. POST: /api/Courses/{courseId : int}/Excuses/Add?userId={int value}
-* Description: Add a excuse for a certain user for a certain course.
-* Response Format: JSON of the added [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#12-excusemodel)
+* Description: Add a excuse for a certain user / team for a certain course. This does NOT update the ExcuseNumber property of [CourseUserModel](https://github.com/jGrader/APIs/wiki/Models#2-courseusermodel) (JSON in the body of the message)
+* Response Format: HttpStatusCode
 * Parameters: {extension} of type [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#12-excusemodel) (JSON in the body of the message), {userId} of type int
-* Permissions: None
+* Permissions: CanGrantExcuses
 
 #### 4. PUT: /api/Courses/{courseId : int}/Excuses/Update/{excuseId : int}
-* Description: Update an existing excuse.
-* Response Format: JSON of the updated [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#12-excusemodel)
+* Description: Update an existing excuse for a certain user / team.
+* Response Format: HttpStatusCode
 * Parameters: {extension} of type [ExcuseModel](https://github.com/jGrader/APIs/wiki/Models#12-excusemodel) (JSON in the body of the message)
 * Permissions: CanGrantExcuses
 
 #### 5. DELETE: /api/Courses/{courseId : int}/Excuses/Delete/{excuseId : int}
-* Description: Delete an existing excuse.
+* Description: Delete an existing excuse for a certain user / team.
 * Response Format: HttpStatusCode
 * Permissions: CanGrantExcuses
