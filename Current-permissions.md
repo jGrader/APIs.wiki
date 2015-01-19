@@ -3,7 +3,7 @@
 The following permissions are being currently used:
 
 ```
-      public enum SuperUserPermissions
+    public enum SuperUserPermissions
     {
         CanDeleteUser = 1,
         CanSeeAllUsers = 1 << 2,
@@ -36,7 +36,7 @@ The following permissions are being currently used:
         CanAddEnrollment = 1 << 5,
         CanUpdateEnrollment = 1 << 6,
         CanDeleteEnrollment = 1 << 7,
-        CanGrantPermissions = 1 << 8,
+        CanGrantPermissions = 1 << 8
     }
 
     public enum CoursePermissions
@@ -66,6 +66,7 @@ The following permissions are being currently used:
         CanGrade = 1 << 21,
         CanSeeExtensions = 1 << 22,
         CanGrantExtensions = 1 << 23,
-        CanGrantExcuses = 1 << 24
+        CanGrantExcuses = 1 << 24,
+        CanSeeFinalGrades = 1 << 25
     }
 ```
