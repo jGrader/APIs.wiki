@@ -6,17 +6,20 @@ The following calls are currently available for the **CurrentUser controller**:
 #### 1. GET: /api/CurrentUser/Courses
 * Description: Retrieves a list of all courses the current logged in user is a member of.
 * Response Format: JSON of IEnumerable<[Course](https://github.com/jGrader/APIs/wiki/Models#1-coursemodel)>
-* Parameters: None
 * Permissions: None
 
-#### 2. GET: /api/CurrentUser/Submissions/{courseId}
+#### 2. GET: /api/CurrentUser/Submissions/{courseId : int}
 * Description: Retrieves a list of all the submissions the current user has for the given course
 * Response Format: JSON of [SubmissionModel](https://github.com/jGrader/APIs/wiki/Models#2=7-submissionmodel)
-* Parameters: {courseId} of type int
 * Permissions: None
 
-#### 3. GET: /api/CurrentUser/Grades/{courseId}
+#### 3. GET: /api/CurrentUser/Grades/{courseId : int}
 * Description: Retrieves a list of all the grades the current user has for the given course
 * Response Format: JSON of [GradeModel](https://github.com/jGrader/APIs/wiki/Models#2=9-grademodel)
-* Parameters: {courseId} of type int
+* Permissions: None
+
+#### 4. GET: /api/CurrentUser/CourseGrade/{courseId : int}
+* Description: Returns either the predicted or the current grade of the current user for a specific course.
+* Response Format: int
+* Parameters: {isPredicted} of type bool
 * Permissions: None
