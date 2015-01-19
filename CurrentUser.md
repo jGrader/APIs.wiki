@@ -2,6 +2,7 @@ The following URL structure exists for this controller:
 >api/CurrentUser/{action}/{courseId : optional}
 
 The following calls are currently available for the **CurrentUser controller**:
+
 **NOTE**: None of these require any permissions at all!!!
 
 #### 1. GET: /api/CurrentUser/Courses
