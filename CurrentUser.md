@@ -18,7 +18,7 @@ The following calls are currently available for the **CurrentUser controller**:
 * Response Format: JSON of [GradeModel](https://github.com/jGrader/APIs/wiki/Models#2=9-grademodel)
 * Permissions: None
 
-#### 4. GET: /api/CurrentUser/CourseGrade/{courseId : int}
+#### 4. GET: /api/CurrentUser/CourseGrade/{courseId : int}?isPredicted = {true / false}
 * Description: Returns either the predicted or the current grade of the current user for a specific course.
 * Response Format: int
 * Parameters: {isPredicted} of type bool
