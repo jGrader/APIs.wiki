@@ -22,7 +22,7 @@ To learn how to properly embed the **sessionId** in the subsequent API calls, pl
 Example of how to get and store the **sessionId** (Javascript):
 ```  
 var sessionId = "";
-var url = "api/Users/Authentication";
+var url = "api/Users/Login";
 var headers = new Array();
 headers["Authorization"] = "Basic" + " " + btoa($("input#username").val() + ":" + $("#password").val()); //Base64 encoding
  
