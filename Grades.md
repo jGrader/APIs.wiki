@@ -18,19 +18,20 @@ The following calls are currently available for the **Grades controller**:
 * Response Format: JSON of [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel)
 * Permissions: CanSeeGrades
 
-#### 4. POST: /api/Courses/{courseId}/Grades/Add 
+#### 4. POST: /api/Courses/{courseId}/Grades/Add?wholeTeam={true/false}
 * Description: Add a new Grade.
-* Response Format: JSON of the added [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel)
-* Parameters: {grade} of type [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel) (JSON in the body of the message)
+* Response Format: HttpStatusCode
+* Parameters: {grade} of type [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel) (JSON in the body of the message), {wholeTeam} of type bool
 * Permissions: CanGrade
 
-#### 5. PUT: /api/Courses/{courseId : int}/Grades/Update/{gradeId : int}
+#### 5. PUT: /api/Courses/{courseId : int}/Grades/Update/{gradeId : int}?wholeTeam={true/false}
 * Description: Update an existing Grade.
-* Response Format: JSON of the updated [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel)
-* Parameters: {grade} of type [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel) (JSON in the body of the message)
+* Response Format: HttpStatusCode
+* Parameters: {grade} of type [GradeModel](https://github.com/jGrader/APIs/wiki/Models#9-grademodel) (JSON in the body of the message), {wholeTeam} of type bool
 * Permissions: CanUpdateGrade
 
-#### 6. DELETE: /api/Courses/{courseId : int}/Grades/Delete/{gradeId : int}
+#### 6. DELETE: /api/Courses/{courseId : int}/Grades/Delete/{gradeId : int}?wholeTeam={true/false}
 * Description: Delete an existing Grade.
 * Response Format: HttpStatusCode
+* Parameters: {wholeTeam} of type bool
 * Permissions: CanDeleteGrade
