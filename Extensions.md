@@ -13,10 +13,10 @@ The following calls are currently available for the **Extensions controller**:
 * Response Format: JSON of IEnumerable<[ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)>
 * Permissions: CanGrantExtensions
 
-#### 3. POST: /api/Courses/{courseId : int}/Extensions/Add 
-* Description: Add a new request for an extension.
+#### 3. POST: /api/Courses/{courseId : int}/Extensions/Add?userId={int value}
+* Description: Add a extension for a certain user to a certain course.
 * Response Format: JSON of the added [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel)
-* Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel) (JSON in the body of the message)
+* Parameters: {extension} of type [ExtensionModel](https://github.com/jGrader/APIs/wiki/Models#13-extensionmodel) (JSON in the body of the message), {userId} of type int
 * Permissions: None
 
 #### 4. PUT: /api/Courses/{courseId : int}/Extensions/Update/{extensionId : int}
