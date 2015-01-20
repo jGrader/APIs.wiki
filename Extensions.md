@@ -1,6 +1,6 @@
 The following URL structure exists for this controller:
 >api/Courses/{courseId}/Extensions/{action}/{extensionId : optional}
->api/Courses/{courseId}/Extensions/{action}/{extensionId : optional}
+>api/Courses/{courseId}/Extensions/{action}/{userId : int}
 
 The following calls are currently available for the **Extensions controller**:
 
