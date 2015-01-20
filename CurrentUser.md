@@ -1,5 +1,6 @@
 The following URL structure exists for this controller:
 >api/CurrentUser/{action}/{courseId : optional}
+>api/CurrentUser/{action}/{courseId : int}/{isPredicted : bool}
 
 The following calls are currently available for the **CurrentUser controller**:
 
@@ -17,10 +18,9 @@ The following calls are currently available for the **CurrentUser controller**:
 * Description: Retrieves a list of all the grades the current user has for the given course
 * Response Format: JSON of [GradeModel](https://github.com/jGrader/APIs/wiki/Models#2=9-grademodel)
 
-#### 4. GET: /api/CurrentUser/CourseGrade/{courseId : int}?isPredicted = {true / false}
+#### 4. GET: /api/CurrentUser/CourseGrade/{courseId : int}/{isPredicted : bool}
 * Description: Returns either the predicted or the current grade of the current user for a specific course.
 * Response Format: int
-* Parameters: {isPredicted} of type bool
 
 #### 5. GET: /api/CurrentUser/ExtensionRequests/{courseId : int}
 * Description: Returns a list of all the extension requests the current user has made for a particular course.
