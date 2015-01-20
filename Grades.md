@@ -1,5 +1,6 @@
 The following URL structure exists for this controller:
 >api/Courses/{courseId}/Grades/{action}/{gradeId : optional}
+>api/Courses/{courseId}/Grades/{action}/{wholeTeam: bool}/{gradeId : optional}
 
 The following calls are currently available for the **Grades controller**:
 
